@@ -1,0 +1,27 @@
+OT Monster Converter is ability to write monsters in the PyOT python format.
+
+- [x] Name
+- [x] Description
+- [x] File Name
+- [x] Experience
+- [x] HP
+- [x] Armor and Shielding
+- [x] Runs at HP
+- [x] Summon mana cost
+- [x] Convince mana cost
+- [x] Illusionable
+- [x] Pushable
+- [x] Push objects and Push monsters
+- [x] sense invisible
+- [x] paralyze immunity
+- [x] Avoid fields
+- [x] Hidden Name
+- [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
+- [ ] Loot
+- [x] IsBoss flag (No such flag for PyOT)
+- [x] Sounds
+- [x] Blood type
+- [ ] Summons
+- [x] Melee
+- [x] Attack stance/range
+- [ ] Abilities including attacks and defenses
