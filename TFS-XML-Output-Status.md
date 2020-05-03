@@ -1,0 +1,27 @@
+OT Monster Converter is ability to write out TFS XML monsters
+
+- [ ] Name
+- [ ] Description
+- [ ] File Name
+- [ ] Experience
+- [ ] HP
+- [ ] Armor and Shielding
+- [ ] Runs at HP
+- [ ] Summon mana cost
+- [ ] Convince mana cost
+- [ ] Illusionable
+- [ ] Pushable
+- [ ] Push objects and Push monsters
+- [ ] sense invisible
+- [ ] paralyze immunity
+- [ ] Avoid fields
+- [ ] Hidden Name
+- [ ] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
+- [ ] Loot
+- [ ] IsBoss flag
+- [ ] Sounds
+- [ ] Blood type
+- [ ] Summons
+- [ ] Melee
+- [ ] Attack stance/range
+- [ ] Abilities including attacks and defenses
