@@ -26,3 +26,9 @@ Normalizing TibiaWiki summon abilities into the following format makes life easi
 ```
 [[summons]]s up to # [[monster(|plural)?]](, # [[monster(|plural)?]])?
 ```
+
+These links ideally should list all the creatures which have summons. That is not the case as some creatures for example, the `Faceless Bane`, don't link to the summons page. To get all results but with many false hits is to search `site:https://tibia.fandom.com/wiki/ "Summons"` in your favorite search engine.
+```
+https://tibia.fandom.com/wiki/Special:WhatLinksHere/Summons?limit=500
+https://tibia.fandom.com/wiki/Special:WhatLinksHere/Summon_Creature?limit=500
+```
