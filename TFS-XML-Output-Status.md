@@ -1,4 +1,4 @@
-OT Monster Converter is ability to write out TFS XML monsters
+OT Monster Converter is able to write out TFS XML monsters
 
 - [ ] Name
 - [ ] Description
