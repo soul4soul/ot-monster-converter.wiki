@@ -1,4 +1,4 @@
-OT Monster Converter is ability to parse the monster format used by PyOT. This format is can be consider dead as PyOT development has ceased.
+OT Monster Converter is ability to parse the monster format used by PyOT. This format can be consider dead as PyOT development has ceased.
 
 - [ ] Name
 - [ ] Description
