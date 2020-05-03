@@ -1,5 +1,6 @@
 Summons can be parsed out of TibiaWiki information from the abilities section. Listed are several abilities sections of creatures which have summons. In OT Monster Converter the abilities are first converted to lower case. Then split by commas and parsed one at a time.
 
+```
 [[melee]] (0-500), [[fire damage|great fireball]] on target (area of effect: [http://img1.wikia.nocookie.net/__cb20080107125550/tibia/en/images/c/c8/hell%27s_core1.gif]) (150-250), [[great energy beam]] ([[life drain]]: 300-480), [[energy damage|energy strike]] (only from close. (210-300), [[mana drain]] (30-120), [[self-healing]] (80-250), [[haste]], [[fire field]], [[paralysis|distance paralyze]], [[summon]]s up to 1 [[fire elemental]].
 
 [[melee]] (0-80) [[poisoned|poison]]s you for 0-8 [[hp]]/turn, [[death hit]] (10-120), [[stalagmite]] (20-120), [[self healing]] (fast, 50-80), [[summon]]s up to 2 [[ghoul]]s or [[ghost]]s or [[mummy|mummies]].
@@ -19,4 +20,4 @@ Summons can be parsed out of TibiaWiki information from the abilities section. L
 [[melee]] (0-90) (poisons you 2 [[hp]]/turn), [[life drain|distance life drain]] (70-150), [[summon creature|summons]] 0-2 [[ghoul]]s, [[invisible]] for a short time, [[drunkenness]], [[self-healing]] (around 50 hp).
 
 [[melee]](0-65) (poisons you 1 [[hp]]/10 turn), [[life drain|distance life drain]] (20-80), [[summon creature|summons chicken]], [[self healing]] (20-40).
-
+```
