@@ -21,3 +21,8 @@ Summons can be parsed out of TibiaWiki information from the abilities section. L
 
 [[melee]](0-65) (poisons you 1 [[hp]]/10 turn), [[life drain|distance life drain]] (20-80), [[summon creature|summons chicken]], [[self healing]] (20-40).
 ```
+
+Normalizing TibiaWiki summon abilities into the following format makes life easier
+```
+[[summons]]s up to # [[monster(|plural)?]](, # [[monster(|plural)?]])?
+```
