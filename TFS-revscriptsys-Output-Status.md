@@ -1,0 +1,27 @@
+OT Monster Converter is able to write the following fields to generate a monster in the TFS revscriptsys format.
+
+- [x] Name
+- [x] Description
+- [x] File Name
+- [x] Experience
+- [x] HP
+- [x] Armor and Shielding
+- [x] Runs at HP
+- [x] Summon mana cost
+- [x] Convince mana cost
+- [x] Illusionable
+- [x] Pushable
+- [x] Push objects and Push monsters
+- [x] sense invisible
+- [x] paralyze immunity
+- [x] Avoid fields
+- [x] Hidden Name
+- [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
+- [x] Loot
+- [x] IsBoss flag
+- [x] Sounds
+- [x] Blood type
+- [x] Summons
+- [x] Melee
+- [x] Attack stance/range
+- [x] Abilities including attacks and defenses
