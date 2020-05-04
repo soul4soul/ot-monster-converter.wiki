@@ -14,7 +14,7 @@ Overview of the features which OT Monster Converter is able to write for TibiaWi
 - [x] Push objects and Push monsters
 - [x] sense invisible
 - [x] paralyze immunity
-- [ ] Avoid fields
+- [x] Avoid fields
 - [ ] Hidden Name
 - [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
 - [ ] Loot
