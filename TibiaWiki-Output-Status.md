@@ -1,24 +1,24 @@
 Overview of the features which OT Monster Converter is able to write for TibiaWiki monster.
 
-- [ ] Name
+- [x] Name
 - [ ] Description
-- [ ] File Name
-- [ ] Experience
-- [ ] HP
-- [ ] Armor and Shielding
+- [x] File Name
+- [x] Experience
+- [x] HP
+- [x] Armor and Shielding
 - [ ] Runs at HP
-- [ ] Summon mana cost
-- [ ] Convince mana cost
-- [ ] Illusionable
-- [ ] Pushable
-- [ ] Push objects and Push monsters
-- [ ] sense invisible
-- [ ] paralyze immunity
+- [x] Summon mana cost
+- [x] Convince mana cost
+- [x] Illusionable
+- [x] Pushable
+- [x] Push objects and Push monsters
+- [x] sense invisible
+- [x] paralyze immunity
 - [ ] Avoid fields
 - [ ] Hidden Name
 - [ ] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
 - [ ] Loot
-- [ ] IsBoss flag
+- [x] IsBoss flag
 - [ ] Sounds
 - [ ] Blood type
 - [ ] Summons
