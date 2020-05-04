@@ -6,7 +6,7 @@ Overview of the features which OT Monster Converter is able to write for TibiaWi
 - [x] Experience
 - [x] HP
 - [x] Armor and Shielding
-- [ ] Runs at HP
+- [x] Runs at HP
 - [x] Summon mana cost
 - [x] Convince mana cost
 - [x] Illusionable
@@ -16,10 +16,10 @@ Overview of the features which OT Monster Converter is able to write for TibiaWi
 - [x] paralyze immunity
 - [ ] Avoid fields
 - [ ] Hidden Name
-- [ ] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
+- [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
 - [ ] Loot
 - [x] IsBoss flag
-- [ ] Sounds
+- [x] Sounds
 - [ ] Blood type
 - [ ] Summons
 - [ ] Melee
