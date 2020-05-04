@@ -1,0 +1,27 @@
+OT Monster Converter is ability to parse the following fields from TibiaWiki Monsters
+
+- [x] name
+- [x] description
+- [x] filename
+- [x] experience
+- [x] hp
+- [x] armor/shielding
+- [x] runsat
+- [x] summon cost
+- [x] convince cost
+- [x] illusionable
+- [x] pushable
+- [x] push objects/push monsters
+- [x] sense invis
+- [x] paraimmue
+- [x] Avoid fire, energy, poison
+- [x] Hidden Name (May be flaky due to limited information provided by tibiawiki)
+- [x] elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
+- [x] Loot (works but all items only use item name as a string)
+- [x] IsBoss flag
+- [x] Sounds
+- [ ] Blood type (TibiaWiki doesn't provide this information, based on primarytype, creature, class, bestiary we could make some kind of guesss)
+- [ ] summons (See [[TibiaWiki-all-possible-summon-statements-to-parse]] for more information about what needs to be done to support this)
+- [ ] melee (Works for basic melee attacks without conditions)
+- [x] attack stance/range (always default to a range of 4)
+- [ ] abilities (all other attacks and defenses)
