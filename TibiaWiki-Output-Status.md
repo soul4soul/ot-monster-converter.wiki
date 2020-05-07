@@ -5,6 +5,7 @@ Overview of the features which OT Monster Converter is able to write for TibiaWi
 - [x] File Name
 - [x] Experience
 - [x] HP
+- [ ] Look type information and corpse (N/A for tibiawiki)
 - [x] Armor and Shielding
 - [x] Runs at HP
 - [x] Summon mana cost
