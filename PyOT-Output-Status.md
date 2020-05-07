@@ -5,6 +5,7 @@ OT Monster Converter is ability to write monsters in the PyOT python format.
 - [x] File Name
 - [x] Experience
 - [x] HP
+- [x] Look type information and corpse
 - [x] Armor and Shielding
 - [x] Runs at HP
 - [x] Summon mana cost
