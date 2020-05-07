@@ -1,4 +1,4 @@
-OT Monster Converter is ability to parse the following fields from TibiaWiki Monsters
+OT Monster Converter is ability to parse the following fields from TibiaWiki Monsters. The quality of this information is limited to the quality of the information on TibiaWiki.
 
 - [x] name
 - [x] description
@@ -20,8 +20,8 @@ OT Monster Converter is ability to parse the following fields from TibiaWiki Mon
 - [x] Loot (works but all items only use item name as a string)
 - [x] IsBoss flag
 - [x] Sounds
-- [ ] Blood type (TibiaWiki doesn't provide this information, based on primarytype, creature, class, bestiary we could make some kind of guesss)
+- [ ] Blood type (TibiaWiki doesn't provide this information. Using the primarytype, creature, class, and bestiary an educated guess could be made)
 - [ ] summons (See [[TibiaWiki-all-possible-summon-statements-to-parse]] for more information about what needs to be done to support this)
 - [ ] melee (Works for basic melee attacks without conditions)
 - [x] attack stance/range (always default to a range of 4)
-- [ ] abilities (all other attacks and defenses)
+- [ ] abilities (limited support for distance (spears etc..) attacks, haste, and healing. Other attacks and defenses are not processed)
