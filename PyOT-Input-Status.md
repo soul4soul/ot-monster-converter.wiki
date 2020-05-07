@@ -5,6 +5,7 @@ OT Monster Converter is ability to parse the monster format used by PyOT. This f
 - [ ] File Name
 - [ ] Experience
 - [ ] HP
+- [ ] Look type information and corpse
 - [ ] Armor and Shielding
 - [ ] Runs at HP
 - [ ] Summon mana cost
