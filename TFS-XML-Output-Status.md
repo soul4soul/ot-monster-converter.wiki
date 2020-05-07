@@ -5,6 +5,7 @@ OT Monster Converter is able to write out TFS XML monsters
 - [ ] File Name
 - [ ] Experience
 - [ ] HP
+- [ ] Look type information and corpse
 - [ ] Armor and Shielding
 - [ ] Runs at HP
 - [ ] Summon mana cost
