@@ -18,11 +18,11 @@ OT Monster Converter is ability to write monsters in the PyOT python format.
 - [x] Avoid fields
 - [x] Hidden Name
 - [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
-- [ ] Loot
+- [x] Loot
 - [x] IsBoss flag (No such flag for PyOT)
 - [x] Sounds
 - [x] Blood type
-- [ ] Summons
+- [x] Summons
 - [x] Melee
 - [x] Attack stance/range
 - [ ] Abilities including attacks and defenses
