@@ -20,7 +20,7 @@ Overview of the features which OT Monster Converter is able to write for TibiaWi
 - [ ] Loot
 - [x] IsBoss flag
 - [x] Sounds
-- [ ] Blood type
+- [ ] Blood type (N/A for tibiawiki)
 - [ ] Summons
 - [ ] Melee
 - [ ] Attack stance/range
