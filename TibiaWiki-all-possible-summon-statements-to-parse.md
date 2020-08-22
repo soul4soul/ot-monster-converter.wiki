@@ -180,7 +180,7 @@ Zavarash ability not parsed "[[summon]] 0-2 [[dark torturer]]s"
 Zevelon Duskbringer ability not parsed "[[summon]]s 3 [[vampires]] at once"
 ```
 
-A somewhat type consuming method is to normalize all the summon abilities on TibiaWiki. This would enable parsing with a single simpler regex. Possible same regex format.
+An approach which would make parsing summons simpler would be under taking the time consuming process of normalizing all the summon abilities on TibiaWiki. For example all summons can be formatted to match a regex similar to the following.
 ```
 [[summons]]s up to (\d+)? [[monster(|plural)?]](, (and)? (\d+)? [[monster(|plural)?]])?
 ```
