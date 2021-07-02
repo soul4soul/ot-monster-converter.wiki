@@ -16,9 +16,9 @@ Overview of the features which OT Monster Converter is able to write for TibiaWi
 - [x] sense invisible
 - [x] paralyze immunity
 - [x] Avoid fields
-- [ ] Hidden Name
+- [x] Hidden Name
 - [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
-- [ ] Loot
+- [x] Loot
 - [x] IsBoss flag
 - [x] Sounds
 - [ ] Blood type (N/A for tibiawiki)
