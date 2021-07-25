@@ -1,0 +1,28 @@
+Warning: All item ids using the 7.7 client ids. This effects the corpse, item loop types, and loot
+
+- [x] Name (casing is wrong)
+- [x] Description
+- [x] File Name
+- [x] Experience
+- [x] HP
+- [x] Look type information and corpse
+- [x] Armor and Shielding
+- [x] Runs at HP
+- [x] Summon mana cost
+- [x] Convince mana cost
+- [x] Illusionable
+- [x] Pushable
+- [x] Push objects and Push monsters
+- [x] sense invisible
+- [x] paralyze immunity
+- [x] Avoid fields
+- [x] Hidden Name
+- [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
+- [x] Loot
+- [x] IsBoss flag
+- [x] Sounds
+- [x] Blood type
+- [x] Summons
+- [x] Melee
+- [x] Attack stance/range
+- [x] Abilities including attacks and defenses
