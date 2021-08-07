@@ -5,7 +5,7 @@ OT Monster Converter is ability to write monsters in the PyOT python format.
 - [x] File Name
 - [x] Experience
 - [x] HP
-- [/] Look type information and corpse (only outfit id and corpse)
+- [ ] Look type information and corpse (only outfit id and corpse)
 - [x] Armor and Shielding
 - [x] Runs at HP
 - [x] Summon mana cost
@@ -18,7 +18,7 @@ OT Monster Converter is ability to write monsters in the PyOT python format.
 - [x] Avoid fields
 - [x] Hidden Name
 - [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
-- [/] Loot (Format doesn't support subType, actionId, and text)
+- [ ] Loot (Format doesn't support subType, actionId, and text)
 - [ ] IsBoss flag (No such flag for PyOT)
 - [x] Sounds
 - [x] Blood type
