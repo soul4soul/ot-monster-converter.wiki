@@ -6,7 +6,7 @@ OT Monster Converter is able to write out TFS XML monsters
 - [x] Experience
 - [x] HP
 - [x] Look type information and corpse (N/A for tibiawiki)
-- [ ] Armor and Shielding
+- [x] Armor and Shielding
 - [x] Runs at HP
 - [x] Summon mana cost
 - [x] Convince mana cost
@@ -23,6 +23,6 @@ OT Monster Converter is able to write out TFS XML monsters
 - [x] Sounds
 - [x] Blood type (N/A for tibiawiki)
 - [x] Summons
-- [ ] Melee
+- [x] Melee
 - [x] Attack stance/range (N/A for tibiawiki)
-- [ ] Abilities including attacks and defenses
+- [x] Abilities including attacks and defenses
