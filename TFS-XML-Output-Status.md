@@ -1,12 +1,12 @@
 OT Monster Converter is able to write out TFS XML monsters
 
 - [x] Name
-- [ ] Description (aka article for tibiawiki)
+- [x] Description (aka article for tibiawiki)
 - [x] File Name
 - [x] Experience
 - [x] HP
-- [ ] Look type information and corpse (N/A for tibiawiki)
-- [x] Armor and Shielding
+- [x] Look type information and corpse (N/A for tibiawiki)
+- [ ] Armor and Shielding
 - [x] Runs at HP
 - [x] Summon mana cost
 - [x] Convince mana cost
@@ -18,11 +18,11 @@ OT Monster Converter is able to write out TFS XML monsters
 - [x] Avoid fields
 - [x] Hidden Name
 - [x] Elemental damages physical, earth, fire, death, energy, holy, ice, bleed/hp, drown
-- [ ] Loot
+- [x] Loot
 - [x] IsBoss flag
 - [x] Sounds
-- [ ] Blood type (N/A for tibiawiki)
-- [ ] Summons
+- [x] Blood type (N/A for tibiawiki)
+- [x] Summons
 - [ ] Melee
-- [ ] Attack stance/range (N/A for tibiawiki)
+- [x] Attack stance/range (N/A for tibiawiki)
 - [ ] Abilities including attacks and defenses
