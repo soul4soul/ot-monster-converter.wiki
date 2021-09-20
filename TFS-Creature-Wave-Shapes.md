@@ -1,5 +1,6 @@
 Generated print outs of TFS wave shapes facing north. The X represents the spot directly in front of the caster which is a hit field, 1's are hit fields, and 0's are misses.
 
+```
 LENGTH 1    SPREAD 0
 X,
 
@@ -674,3 +675,4 @@ LENGTH 10    SPREAD 8
 1, 1, 1,
 0, 1, 0,
 0, X, 0,
+```
