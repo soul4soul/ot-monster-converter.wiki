@@ -17,6 +17,26 @@ Ball/Radius Shapes. Taken directly from source in `combat.cpp` in function `void
 	};
 ```
 
+Ring Shapes.  Taken directly from source in `combat.cpp` in function `void AreaCombat::setupAreaRing(int32_t ring)`
+```
+    int32_t area2[13][13] = {
+        {0, 0, 0, 0, 0, 7, 7, 7, 0, 0, 0, 0, 0},
+        {0, 0, 0, 0, 7, 6, 6, 6, 7, 0, 0, 0, 0},
+        {0, 0, 0, 7, 6, 5, 5, 5, 6, 7, 0, 0, 0},
+        {0, 0, 7, 6, 5, 4, 4, 4, 5, 6, 7, 0, 0},
+        {0, 7, 6, 5, 4, 3, 3, 3, 4, 5, 6, 7, 0},
+        {7, 6, 5, 4, 3, 2, 0, 2, 3, 4, 5, 6, 7},
+        {7, 6, 5, 4, 3, 0, 1, 0, 3, 4, 5, 6, 7},
+        {7, 6, 5, 4, 3, 2, 0, 2, 3, 4, 5, 6, 7},
+        {0, 7, 6, 5, 4, 3, 3, 3, 4, 5, 6, 7, 0},
+        {0, 0, 7, 6, 5, 4, 4, 4, 5, 6, 7, 0, 0},
+        {0, 0, 0, 7, 6, 5, 5, 5, 6, 7, 0, 0, 0},
+        {0, 0, 0, 0, 7, 6, 6, 6, 7, 0, 0, 0, 0},
+        {0, 0, 0, 0, 0, 7, 7, 7, 0, 0, 0, 0, 0}
+    };
+
+```
+
 Generated print outs of TFS wave shapes facing north. The X represents the spot directly in front of the caster which is a hit field, 1's are hit fields, and 0's are misses.
 
 ```
