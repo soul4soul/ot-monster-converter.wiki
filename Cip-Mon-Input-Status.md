@@ -1,5 +1,3 @@
-Warning: All item ids using the 7.7 client ids. This effects the corpse, item loop types, and loot
-
 - [x] Name (casing is wrong)
 - [x] Description
 - [x] File Name
