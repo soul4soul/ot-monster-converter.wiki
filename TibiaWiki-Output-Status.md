@@ -1,7 +1,7 @@
 Overview of the features which OT Monster Converter is able to write for TibiaWiki monster.
 
 - [x] Name
-- [ ] Description
+- [x] Description
 - [x] File Name
 - [x] Experience
 - [x] HP
@@ -22,7 +22,7 @@ Overview of the features which OT Monster Converter is able to write for TibiaWi
 - [x] IsBoss flag
 - [x] Sounds
 - [ ] Blood type (N/A for tibiawiki)
-- [ ] Summons
-- [ ] Melee
+- [x] Summons
+- [x] Melee
 - [ ] Attack stance/range
-- [ ] Abilities including attacks and defenses
+- [x] Abilities including attacks and defenses
