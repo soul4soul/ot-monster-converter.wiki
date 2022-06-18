@@ -21,6 +21,6 @@
 - [x] Sounds
 - [x] Blood type
 - [x] Summons
-- [x] Melee (MISSING: poison damage on melee)
+- [x] Melee
 - [x] Attack stance/range
 - [x] Abilities including attacks and defenses (MISSING: monster buff abilities)
