@@ -21,6 +21,6 @@
 - [x] Sounds
 - [x] Blood type
 - [x] Summons
-- [x] Melee
+- [x] Melee (MISSING: monster training, not parsed because no openly available OT engine supports this feature nor does TW)
 - [x] Attack stance/range
 - [x] Abilities including attacks and defenses (MISSING: monster buff abilities)
