@@ -21,9 +21,8 @@ OT Monster Converter is ability to parse the following fields from TibiaWiki Mon
 - [x] Loot (works but all items only use item name as a string)
 - [x] IsBoss flag
 - [x] Sounds
-- [ ] Blood type (N/A TibiaWiki doesn't provide this information. Using the primarytype, creature, class, and bestiary an educated guess could be made) [Adding a blood type parameter would be a good project to take on and add to TibiaWiki.  What's nice is that the wiki already talks about the different blood types on this page https://tibia.fandom.com/wiki/Physical_Damage]
-
-- [ ] summons (See [[TibiaWiki-all-possible-summon-statements-to-parse]] for more information about what needs to be done to support this)
-- [ ] melee (Works for basic melee attacks without conditions)
+- [ ] Blood type (N/A TibiaWiki doesn't provide this information. Using the primarytype, creature, class, and bestiary an educated guess in made for some creatures)
+- [x] summons (Support for parsing summons but doesn't handle "special" summons such as creating real monsters or summoning multiple at once)
+- [x] melee and poison condition
 - [x] attack stance/range (always default to a range of 4)
-- [ ] abilities (limited support for distance (spears etc..) attacks, haste, and healing. Other attacks and defenses are not processed)  (Keep an on eye the usage of [Template:Ability_List](https://tibia.fandom.com/wiki/Template:Ability_List), [Template:Scene](https://tibia.fandom.com/wiki/Template:Scene), and [Template:Ability](https://tibia.fandom.com/wiki/User:Lord_Galarzaa/Template:Ability) as standardize replacements for creature abilities)
+- [ ] abilities (Reasonable support for abilities but they must be defined using the ability templates and provide scene data. [Template:Ability_List](https://tibia.fandom.com/wiki/Template:Ability_List), [Template:Scene](https://tibia.fandom.com/wiki/Template:Scene), and [Template:Ability](https://tibia.fandom.com/wiki/Template:Ability)
