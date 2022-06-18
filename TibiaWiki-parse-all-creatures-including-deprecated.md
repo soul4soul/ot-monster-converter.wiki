@@ -5,7 +5,7 @@ By default creatures listed as deprecated on TibiaWiki are not parsed using OT M
 1. Navigate to your personal profile page `https://tibia.fandom.com/wiki/User:<your-username-here>`
 1. Edit your profile, select the sources tab
 1. Paste the source into your profile sources tab
-1. Remove the all lines which match `| notcategory=Deprecated`. There should be 3 or 4 lines in total.
+1. Remove the all lines which match `| notcategory=Deprecated`.
 1. Publish the changes
 1. In the file `MonsterFileProcessor.cs` in function `GetWikiMonsters` change the url to `https://tibia.fandom.com/wiki/User:<your-username-here>`
 1. Recompile OT Monster Converter
