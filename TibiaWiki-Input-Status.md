@@ -25,4 +25,4 @@ OT Monster Converter is ability to parse the following fields from TibiaWiki Mon
 - [x] summons (Support for parsing summons but doesn't handle "special" summons such as creating real monsters or summoning multiple at once)
 - [x] melee and poison condition
 - [x] attack stance/range (always default to a range of 4)
-- [ ] abilities (Reasonable support for abilities but they must be defined using the ability templates and provide scene data. [Template:Ability_List](https://tibia.fandom.com/wiki/Template:Ability_List), [Template:Scene](https://tibia.fandom.com/wiki/Template:Scene), and [Template:Ability](https://tibia.fandom.com/wiki/Template:Ability)
+- [ ] abilities (Reasonable support for abilities but they must be defined using the ability templates and provide scene data [Template:Ability_List](https://tibia.fandom.com/wiki/Template:Ability_List), [Template:Scene](https://tibia.fandom.com/wiki/Template:Scene), and [Template:Ability](https://tibia.fandom.com/wiki/Template:Ability))
