@@ -1,4 +1,4 @@
-This is a sample of `launchSettings.json` which develops might find useful for working with the software and debugging issues.
+This is a sample of `launchSettings.json` which developers might find useful for working with the software and debugging issues.
 
 ```
 {
