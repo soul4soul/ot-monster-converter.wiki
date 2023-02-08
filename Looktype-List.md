@@ -5,7 +5,7 @@
 
 ```
 id,colors,addon 1,addon 2,can mount,name,sprite added,is mount
-1,no,no,no,no,Classic,,no
+1,no,no,no,no,Human,,no
 2,no,no,no,no,Orc Warlord,,no
 3,no,no,no,no,Warwolf,,no
 4,no,no,no,no,Orc Rider,,no
